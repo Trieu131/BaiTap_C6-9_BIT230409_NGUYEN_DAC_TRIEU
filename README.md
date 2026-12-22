@@ -2,7 +2,6 @@
 
 - Họ tên: Nguyễn Đắc Triều
 - Mã SV: BIT230409
--Lớp: [Điền lớp của bạn]
 - Tên dự án: PuzzleMascot2D
 
  Mô tả game
